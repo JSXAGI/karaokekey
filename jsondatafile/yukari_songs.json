@@ -70,7 +70,7 @@
     "year": "",
     "genre": "",
     "memo": ""
-  }
+  },
   {
     "id": "yukarisongs_07",
     "title": "東京デラシネ〜根なし草〜",
@@ -82,9 +82,9 @@
     "year": "2026",
     "genre": "",
     "memo": ""
-	}
+  },
   {
-    "id": "yukarisongs_07",
+    "id": "yukarisongs_08",
     "title": "泣いたら…",
     "artist": "三木ゆかり",
     "key": "原曲キー",
@@ -94,5 +94,5 @@
     "year": "2026",
     "genre": "",
     "memo": ""
-	}
+  }
 ]
